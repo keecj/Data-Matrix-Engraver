@@ -1,0 +1,6 @@
+PyQt6
+numpy
+opencv-python
+pylibdmtx
+pystrich
+pywin32
